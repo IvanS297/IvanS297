@@ -15,7 +15,7 @@
 ### Моё портфолио:
 🔍🔦 [Анти-стекло математический фильтр для 2д лидара](https://github.com/IvanS297/lidar_filter)  
 🤖🚑 [Автономный дифференциальный робот на ROS2, который исследует квартиры или пространства, строит карту, может локализироваться и перемещаться по ней самостоятельно](https://github.com/IvanS297/ROS2-Robot)  
-🧱👁️ [Сортировщик LEGO деталей на Arduino и YOLO v8](https://github.com/IvanS297/yolo_lego_sorter)
+🧱👁️ [Сортировщик LEGO деталей на Arduino и YOLO v8](https://github.com/IvanS297/yolo_lego_sorter)  
 💻📕 [Решение задач с параллели C в T поколении](https://github.com/IvanS297/Tpokolenie)
 
 ### Статистика:
